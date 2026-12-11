@@ -12,7 +12,6 @@
 ```sh
 1 2 3 8
 ```
-&nbsp;
 
 <img src="assets/grade.webp"/>
 
